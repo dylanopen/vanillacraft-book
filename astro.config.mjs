@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
-import starlightCatppuccin from '@catppuccin/starlight'
+// import starlightCatppuccin from '@catppuccin/starlight'
+import starlightThemeExquisitus from 'starlight-theme-exquisitus';
+import { defineConfig } from 'astro/config';
 
 export default defineConfig({
 	integrations: [
@@ -12,7 +14,7 @@ export default defineConfig({
 				{ icon: 'email', label: 'Send us an email', href: 'mailto:info@vanillacraft.org' },
 			],
 			plugins: [
-				starlightCatppuccin(),
+				starlightThemeExquisitus(),
 			],
 			sidebar: [
 				'',

@@ -49,7 +49,6 @@ export default defineConfig({
 					collapsed: true,
 					items: [
 						'application/guidelines',
-						'application/ideas',
 					],
 				},
 				{
@@ -64,6 +63,7 @@ export default defineConfig({
 							collapsed: true,
 							items: [
 								'staff/dylancode',
+								'staff/lucy',
 								'staff/bozbozza',
 								'staff/bluemitted',
 								'staff/potatoesrcool1',
